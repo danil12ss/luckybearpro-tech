@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бонусы Лаки Бир (Lucky Bear) — расчёт вейджера и оборота</title>
+<meta name="description" content="Калькулятор оборота в BYN с учётом бонуса, депозита и процента зачёта. Примеры расчёта и ограничения, которые важно проверить.">
+<meta name="theme-color" content="#f5faff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="Бонусы Лаки Бир (Lucky Bear) — расчёт вейджера и оборота">
+<meta property="og:description" content="Калькулятор оборота в BYN с учётом бонуса, депозита и процента зачёта. Примеры расчёта и ограничения, которые важно проверить.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luckybearpro.tech/bonus.html">
+<meta property="og:locale" content="ru_BY">
+<link rel="canonical" href="https://luckybearpro.tech/bonus.html">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="preload" as="font" type="font/woff" href="assets/display.woff" crossorigin>
+
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/metrika.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head><body data-page="bonus">
+<a class="skip" href="#content">Перейти к содержанию</a>
+<header><div class="wrap bar">
+<a class="brand" aria-label="Lucky Bear, главная" href="./"><img src="assets/menu-logo.png" width="638" height="129" alt="Lucky Bear"></a>
+<nav id="menu" aria-label="Главное меню"><a href="games.html">Игры</a><a href="bonus.html" aria-current="page">Бонусы</a><a href="promo.html">Промокоды</a><a href="app.html">Приложение</a><a href="faq.html">Вопросы</a></nav>
+<div class="actions nav-actions"><button class="round" id="search-btn" type="button" aria-label="Открыть поиск" aria-haspopup="dialog"><svg class="ico i-search" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5.4 5.4"/></svg></button><a class="btn login" data-partner href="https://superplay111.store/8P49bV" rel="sponsored nofollow noopener noreferrer" aria-label="Вход в Lucky Bear · партнёрская ссылка · 21+"><svg class="ico i-user" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.7" r="4"/><path d="M4.5 21C5 12.7 19 12.7 19.5 21"/></svg>Вход</a><button class="round" id="hamburger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню"><svg class="ico i-menu" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+</div></header>
+<main id="content"><section class="inner-hero"><div class="wrap mini-inner"><div><nav aria-label="Путь по сайту" class="crumb"><a href="./">Главная</a><span aria-hidden="true">/</span><span>Бонусы</span></nav><h1>Бонусы <span>Лаки Бир</span></h1><p>Что скрывается за множителем и как меняется расчёт, если в оборот засчитывают только часть ставки.</p></div><img class="mini-art gift" src="assets/gift.webp" alt=""></div></section><section class="wrap block" id="calculator">
+<h2>Калькулятор оборота</h2>
+<p class="section-lead">Пример в BYN. Введите числа из правил акции. Мы не подтверждаем, что эти условия действуют в Lucky Bear.</p>
+<div class="tool">
+<form id="math" novalidate><fieldset><legend>База расчёта</legend><div class="switch">
+<label><input name="base" type="radio" value="one" checked><span>Только бонус</span></label>
+<label><input name="base" type="radio" value="both"><span>Бонус и депозит</span></label></div></fieldset>
+<div class="fields">
+<label>Бонус, BYN<input type="text" inputmode="decimal" name="bonus" maxlength="12" value="20" required></label>
+<label hidden id="dep-field">Депозит, BYN<input type="text" inputmode="decimal" name="deposit" maxlength="12" value="40" required disabled></label>
+<label>Вейджер, ×<input type="text" inputmode="decimal" name="factor" value="10" maxlength="8" required></label>
+<label>Доля в зачёт, %<input type="text" inputmode="decimal" name="share" value="100" maxlength="6" required></label>
+</div><button type="reset" class="minor"><svg class="ico i-reset" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M4 9a8.5 8.5 0 1 1 .4 6"/></svg>Вернуть пример</button></form>
+<div class="output" role="status"><span>Общий объём ставок</span><output id="total">200 BYN</output><p id="formula">20 × 10 ÷ 1 = 200 BYN</p><p id="invalid" hidden></p>
+<p class="caution">Оборот показывает сумму всех ставок. Деньги можно потерять задолго до выполнения условия.</p></div></div></section><section class="wrap block split" id="rules"><div class="column"><h2>Что проверить в правилах</h2><p>Множитель — одно из нескольких условий. Для сравнения предложений важны и остальные пункты.</p><a class="textlink" href="promo.html#check">Чек-лист промокода</a></div><div class="article"><h3>К какой сумме применяют множитель</h3><p>Для бонуса 20 BYN с вейджером ×10 нужен зачтённый оборот 200 BYN. Если в расчёте участвует и депозит 40 BYN, требование вырастает до 600 BYN.</p><h3>Какая доля ставки идёт в зачёт</h3><p>При доле 50% из каждых 10 BYN в оборот попадут 5 BYN. Для зачёта 200 BYN общий объём ставок составит 400 BYN. При нулевой доле выполнить условие в этой игре невозможно.</p><h3>Когда заканчивается срок</h3><p>Срок активации предложения и период выполнения требований могут различаться. Важны часовой пояс, момент начала и время окончания каждого периода.</p><h3>Что ограничивает вывод</h3><p>Найдите лимит выплаты, исключённые игры и ограничения на сумму одной ставки. Даже выполнение оборота не гарантирует, что на балансе останутся деньги.</p></div></section></main>
+<footer><div class="wrap">
+<div class="footer-top"><a class="brand" aria-label="Lucky Bear, главная" href="./"><img src="assets/menu-logo.png" width="638" height="129" alt="Lucky Bear"></a><nav aria-label="Разделы"><a href="games.html">Игры</a><a href="bonus.html" aria-current="page">Бонусы</a><a href="promo.html">Промокоды</a><a href="app.html">Приложение</a><a href="faq.html">Вопросы</a></nav><span class="age">21+</span></div>
+<nav class="other" aria-label="Полезные ссылки"><a href="mirror.html">Вход и адрес сайта</a><a href="reviews.html">Отзывы</a><a href="contacts.html">Поддержка</a><a href="privacy.html">Конфиденциальность</a><button type="button" data-prefs>Настройки аналитики</button></nav>
+<p>Независимый гид по Lucky Bear. Мы не представляем казино, не принимаем ставки и не управляем игровыми счетами. Мы можем получить вознаграждение за переход по партнёрским ссылкам на кнопках и карточках игр.</p>
+<p>Для аудитории 21+. Азартные игры могут вызвать зависимость и привести к потере денег.</p>
+</div></footer>
+<dialog id="search" aria-labelledby="search-title"><div class="dtop"><h2 id="search-title">Поиск по сайту</h2><button type="button" class="round" aria-label="Закрыть поиск" data-close><svg class="ico i-close" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+ <label class="search-box"><svg class="ico i-search" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5.4 5.4"/></svg><input type="search" id="q" placeholder="Игра, бонус или вопрос" autocomplete="off" aria-label="Что найти"></label>
+ <div id="results" aria-live="polite"></div></dialog>
+<dialog id="prefs" aria-labelledby="pref-label"><div class="dtop"><h2 id="pref-label">Аналитика</h2><button type="button" class="round" aria-label="Закрыть настройки" data-close><svg class="ico i-close" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+<p>С вашего согласия мы используем Яндекс Метрику для подсчёта визитов и переходов к партнёру. Вебвизор отключён. Подробности в разделе <a class="textlink" href="privacy.html">«Конфиденциальность»</a>.</p><p id="pref-state"></p>
+<div class="actions"><button class="btn outline" type="button" data-choice="no">Отключить</button><button class="btn" type="button" data-choice="yes">Разрешить</button></div></dialog>
+<aside hidden id="consent" aria-label="Настройки аналитики"><div><b>Статистика сайта</b><p>Разрешить Яндекс Метрике считать визиты и внешние переходы? <a href="privacy.html" class="textlink">Подробнее</a></p></div><div class="actions"><button type="button" class="btn outline" data-choice="no">Нет</button><button class="btn" type="button" data-choice="yes">Разрешить</button></div></aside>
+</body></html>
